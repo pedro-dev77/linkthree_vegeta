@@ -1,0 +1,101 @@
+/* ===== RESET GERAL ===== */
+* {
+    margin: 0;                /* tira as margens padrão que o navegador coloca */
+    padding: 0;               /* tira os preenchimentos padrão */
+    box-sizing: border-box;   /* faz com que largura e altura incluam padding e borda (mais fácil de calcular) */
+}
+
+/* ===== FUNDO DA PÁGINA ===== */
+body {
+    background: linear-gradient(135deg, #0B1F4A, #000000);  /* cor escura, combina com o tema do Vegeta */
+    color: white;                       /* texto branco pra contrastar com o fundo */
+}
+
+/* ===== FOTO DE PERFIL ===== */
+.foto-perfil {
+    width: 120px;                /* largura fixa da imagem */
+    border-radius: 50%;          /* deixa a imagem redonda */
+    border: 3px solid rgb(2, 16, 80);   /* borda azul escuro (igual o uniforme do Vegeta) */
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);  /* sombra leve pra destacar do fundo */
+    opacity: 0.9;                 /* levemente transparente, dá um toque suave */
+    object-fit: cover;            /* garante que a imagem não fique distorcida */
+}
+
+/* ===== TEXTOS PRINCIPAIS ===== */
+h1, p {
+    color: white;                 /* texto branco */
+    font-family: 'Segoe UI', sans-serif;  /* fonte moderna e limpa */
+}
+
+h1 {
+    font-size: 2rem;              /* tamanho do nome */
+    margin-bottom: 0.5rem;        /* espaço entre o nome e o subtítulo */
+}
+
+p {
+    font-size: 1rem;              /* tamanho do subtítulo */
+    margin-top: -10px;            /* puxa o subtítulo pra cima, deixando ele mais perto do nome */
+    margin-bottom: 2rem;          /* espaço antes dos botões */
+    opacity: 0.9;                 /* deixa o subtítulo um pouco mais suave que o nome */
+}
+
+/* ===== BOTÕES (LINKS) ===== */
+a {
+    display: flex;                /* ativa o flexbox pro ícone e texto ficarem organizados */
+    align-items: center;          /* alinha ícone e texto verticalmente no meio */
+    justify-content: flex-start;  /* ícone fica à esquerda, texto depois */
+    position: relative;           /* necessário pro texto ser centralizado depois */
+
+    color: white;                 /* cor do texto */
+    background-color: rgb(1, 1, 150);  /* azul escuro (cor do uniforme do Vegeta) */
+    text-decoration: none;        /* tira o sublinhado padrão do link */
+    border-radius: 15px;          /* bordas arredondadas */
+    border: 1px solid white;      /* borda branca fina */
+    padding: 12px 20px;           /* padding: 12px em cima/baixo, 20px nas laterais */
+    margin: 10px;                 /* espaço entre os botões */
+    font-size: 15px;              /* tamanho da fonte */
+    width: 400px;                 /* todos os botões com a mesma largura */
+}
+
+/* ===== TEXTO DENTRO DO BOTÃO ===== */
+a span {
+    position: absolute;           /* tira o texto do fluxo normal */
+    left: 50%;                    /* coloca o texto no meio da largura do botão */
+    transform: translateX(-50%);  /* ajusta pra ele ficar exatamente no centro (corrige a posição) */
+    white-space: nowrap;          /* impede que o texto quebre em duas linhas */
+}
+
+/* ===== ÍCONE DENTRO DO BOTÃO ===== */
+a img {
+    width: 20px;                  /* largura fixa pro ícone */
+    height: 20px;                 /* altura fixa pro ícone (proporção quadrada) */
+    position: relative;           /* mantém o ícone no fluxo, mas acima do texto se precisar */
+    z-index: 1;                   /* garante que o ícone fique na frente (caso algo sobreponha) */
+}
+
+/* ===== EFEITO HOVER ===== */
+a:hover {
+    background-color: #ffd700;    /* fundo dourado quando passa o mouse (realeza do Vegeta) */
+    color: rgb(1, 1, 150);        /* texto muda pra azul escuro */
+    border-color: white;          /* borda continua branca */
+    transform: scale(1.05);       /* aumenta levemente o botão */
+    transition: 0.4s;             /* animação suave nas mudanças */
+}
+
+/* ===== CARD PRINCIPAL ===== */
+.card-vegeta {
+    display: flex;                /* ativa flexbox */
+    flex-direction: column;       /* organiza os itens em coluna (imagem, textos, botões) */
+    justify-content: center;      /* centraliza tudo na vertical */
+    align-items: center;          /* centraliza tudo na horizontal */
+    min-height: 100vh;            /* altura mínima de 100% da tela (pra centralizar certinho) */
+
+}
+
+/* ===== ÁREA DOS BOTÕES ===== */
+.links {
+    display: flex;                /* flexbox pros botões */
+    flex-direction: column;       /* botões um embaixo do outro */
+    justify-content: center;      /* centraliza verticalmente (se sobrar espaço) */
+    align-items: center;          /* centraliza horizontalmente */
+}
